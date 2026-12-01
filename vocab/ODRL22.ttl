@@ -1076,7 +1076,7 @@ odrl:
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Device"@en ;
 	skos:definition "An identified device used for exercising the action of the Rule."@en ;
-	skos:note "See System Device." ;
+	skos:note "See System Device."@en ;
     owl:deprecated true ;
 	skos:exactMatch :systemDevice .
 
@@ -1085,7 +1085,7 @@ odrl:
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Elapsed Time"@en ;
 	skos:definition "A continuous elapsed time period which may be used for exercising of the action of the Rule. Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]]."@en ;
-	skos:note "Only the eq, lt, lteq operators SHOULD be used. See also Metered Time. <br />Example: <code>elapsedTime eq PT60M</code> indicates a total elapsed time of 60 Minutes." ;
+	skos:note "Only the eq, lt, lteq operators SHOULD be used. See also Metered Time. <br />Example: <code>elapsedTime eq PT60M</code> indicates a total elapsed time of 60 Minutes."@en ;
     skos:scopeNote "Non-Normative"@en .
 
 :event
@@ -1133,7 +1133,7 @@ odrl:
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Metered Time"@en ;
 	skos:definition "An accumulated amount of one to many metered time periods which were used for exercising the action of the Rule. Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]]."@en ;
-	skos:note "Only the eq, lt, lteq operators SHOULD be used. See also Elapsed Time. <br />Example: <code>meteredTime lteq PT60M</code> indicates an accumulated period of 60 Minutes or less." ;
+	skos:note "Only the eq, lt, lteq operators SHOULD be used. See also Elapsed Time. <br />Example: <code>meteredTime lteq PT60M</code> indicates an accumulated period of 60 Minutes or less."@en ;
     skos:scopeNote "Non-Normative"@en .
 
 :payAmount
@@ -1241,7 +1241,7 @@ odrl:
 	rdfs:label "System"@en ;
 	skos:definition "An identified computing system used for exercising the action of the Rule."@en ;
     owl:deprecated true ;
-	skos:note "See System Device" ;
+	skos:note "See System Device"@en ;
 	skos:exactMatch :systemDevice .
 
 :systemDevice
@@ -1258,7 +1258,7 @@ odrl:
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Recurring Time Interval"@en ;
 	skos:definition "A recurring period of time before the next execution of the action of the Rule. Right operand value MUST be an xsd:duration as defined by [[xmlschema11-2]]."@en ;
-	skos:note "Only the eq operator SHOULD be used. <br />Example: <code>timeInterval eq P7D</code> indicates a recurring 7 day period." ;
+	skos:note "Only the eq operator SHOULD be used. <br />Example: <code>timeInterval eq P7D</code> indicates a recurring 7 day period."@en ;
     skos:scopeNote "Non-Normative"@en .
 
 :unitOfCount
@@ -1616,7 +1616,7 @@ odrl:
 	rdfs:label "Play"@en ;
 	:includedIn odrl:use ;
 	skos:definition "To create a sequential and transient rendition of an Asset."@en ;
-    skos:note "For example, to play a video or audio track. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used.";
+    skos:note "For example, to play a video or audio track. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used."@en;
     skos:scopeNote "Non-Normative"@en .
 
 :present
@@ -1625,7 +1625,7 @@ odrl:
 	rdfs:label "Present"@en ;
 	skos:definition "To publicly perform the Asset."@en ;
     :includedIn odrl:use ;
-    skos:note "The asset can be performed (or communicated) in public.";
+    skos:note "The asset can be performed (or communicated) in public."@en;
     skos:scopeNote "Non-Normative"@en .
 
 :preview
@@ -1693,7 +1693,7 @@ odrl:
 	rdfs:label "Stream"@en ;
 	skos:definition "To deliver the Asset in real-time."@en ;
 	:includedIn odrl:use ;
-    skos:note "The Asset may be utilised in real-time as it is being delivered. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used.";
+    skos:note "The Asset may be utilised in real-time as it is being delivered. If the action is to be performed to a wider audience than just the Assignees, then the Recipient constraint is recommended to be used."@en;
     skos:scopeNote "Non-Normative"@en .
 
 :synchronize
@@ -1710,7 +1710,7 @@ odrl:
 	rdfs:label "Text-to-speech"@en ;
 	skos:definition "To have a text Asset read out loud."@en ;
     :includedIn odrl:use ;
-    skos:note "If the action is to be performed to a wider audience than just the Assignees, then the recipient constraint is recommended to be used.";
+    skos:note "If the action is to be performed to a wider audience than just the Assignees, then the recipient constraint is recommended to be used."@en;
     skos:scopeNote "Non-Normative"@en .
 
 :transfer
