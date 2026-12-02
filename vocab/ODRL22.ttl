@@ -396,7 +396,7 @@ odrl:
 	rdfs:isDefinedBy odrl: ;
 	rdfs:subClassOf :Asset ;
 	rdfs:label "Asset Collection"@en ;
-	skos:definition "An Asset that is collection of individual resources"@en .
+	skos:definition "An Asset that is a collection of individual resources"@en .
 
 :partOf
 	a rdf:Property , owl:ObjectProperty, skos:Concept ;
@@ -466,7 +466,7 @@ odrl:
 	a rdf:Property, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Source"@en ;
-	skos:definition "Reference to a Asset/PartyCollection"@en ;
+	skos:definition "Reference to an Asset/PartyCollection"@en ;
 	skos:note "Used by AssetCollection and PartyCollection when constraints are applied."@en ;
 	rdfs:domain [
 		a owl:Class ;
@@ -583,7 +583,7 @@ odrl:
 	a rdf:Property , owl:ObjectProperty, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Inherit Relation"@en ;
-	skos:definition "Indentifies the type of inheritance."@en ;
+	skos:definition "Identifies the type of inheritance."@en ;
 	skos:note "For example, this may indicate the business scenario, such as subscription, or prior arrangements between the parties (that are not machine representable)."@en ;
 #	rdfs:domain :Policy ;
 #	rdfs:range rdfs:Resource ;
@@ -644,8 +644,8 @@ odrl:
 	a rdf:Property, owl:ObjectProperty, owl:TransitiveProperty, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Included In"@en ;
-	skos:definition "An Action transitively asserts that another Action that encompasses its operational semantics."@en ;
-	skos:note "The purpose is to explicitly assert that the semantics of the referenced instance of an other Action encompasses (includes) the semantics of this instance of Action. The includedIn property is transitive, and as such, the Actions form ancestor relationships."@en ;
+	skos:definition "An Action transitively asserts that another Action encompasses its operational semantics."@en ;
+	skos:note "The purpose is to explicitly assert that the semantics of the referenced instance of another Action encompasses (includes) the semantics of this instance of Action. The includedIn property is transitive, and as such, the Actions form ancestor relationships."@en ;
 	rdfs:domain :Action ;
 	rdfs:range :Action  .
 
