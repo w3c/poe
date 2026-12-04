@@ -66,7 +66,6 @@
             <xs:element ref="o:consequence" minOccurs="0" maxOccurs="unbounded"/> <!-- Must not appear if the Duty is a consequence -->
             <xs:any namespace="##other" processContents="lax" minOccurs="0" maxOccurs="unbounded"/>
         </xs:choice>
-        <xs:attribute name="uid" type="xs:anyURI "/>
         <xs:attributeGroup ref="o:idAttributes"/>
     </xs:complexType>
 
@@ -75,7 +74,6 @@
         <xs:choice minOccurs="0" maxOccurs="unbounded">
             <xs:element name="refinement" type="o:Constraint" minOccurs="0" maxOccurs="unbounded"/>
         </xs:choice>
-        <xs:attribute name="uid" type="xs:anyURI"/>   <!--Required Attribute-->
         <xs:attribute name="relation" type="xs:anyURI"/>   <!--Required Attribute-->
         <xs:attribute name="partOf" type="o:listOfURIs"/>
         <xs:attribute name="source" type="xs:anyURI"/>
@@ -88,7 +86,6 @@
         <xs:choice minOccurs="0" maxOccurs="unbounded">
             <xs:element name="refinement" type="o:Constraint" minOccurs="0" maxOccurs="unbounded"/>
         </xs:choice>
-        <xs:attribute name="uid" type="xs:anyURI"/>   <!--Required Attribute-->
         <xs:attribute name="function" type="xs:anyURI"/>  <!--Required Attribute-->
         <xs:attribute name="partOf" type="xs:anyURI"/>
         <xs:attribute name="source" type="xs:anyURI"/>
@@ -140,6 +137,7 @@
     <xs:attributeGroup name="idAttributes">
         <xs:attribute name="id" type="xs:ID"/>
         <xs:attribute name="idref" type="xs:IDREF"/>
+        <xs:attribute name="uid" type="xs:anyURI "/>
         <xs:anyAttribute namespace="##other" processContents="lax"/>
     </xs:attributeGroup>
 </xs:schema>
