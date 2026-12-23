@@ -463,7 +463,7 @@ odrl:
 	] .
 
 :source
-	a rdf:Property, skos:Concept ;
+	a rdf:Property, owl:ObjectProperty, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Source"@en ;
 	skos:definition "Reference to an Asset/PartyCollection"@en ;
@@ -590,7 +590,7 @@ odrl:
 
 
 :profile
-	a rdf:Property, skos:Concept ;
+	a rdf:Property, owl:ObjectProperty, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Profile"@en ;
 	skos:definition "The identifier(s) of an ODRL Profile that the Policy conforms to."@en ;
@@ -813,7 +813,7 @@ odrl:
 	rdfs:range :Duty .
 
 :unit
-	a rdf:Property ;
+	a rdf:Property, owl:ObjectProperty ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:domain :Constraint ;
 	rdfs:label "Unit"@en ;
@@ -857,7 +857,7 @@ odrl:
 	rdfs:domain :Constraint .
 
 :leftOperand
-	a rdf:Property, skos:Concept ;
+	a rdf:Property, owl:ObjectProperty, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
 	rdfs:label "Has Left Operand"@en ;
 	skos:definition "The left operand in a constraint expression."@en ;
@@ -2258,6 +2258,7 @@ cc:SourceCode
 	skos:definition rdf:type owl:AnnotationProperty .
 	skos:broaderTransitive rdf:type owl:AnnotationProperty .
 	skos:hasTopConcept rdf:type owl:AnnotationProperty .
+	skos:exactMatch rdf:type owl:AnnotationProperty .
 	dct:contributor rdf:type owl:AnnotationProperty .
 	dct:license rdf:type owl:AnnotationProperty .
 	dct:issued rdf:type owl:AnnotationProperty .
@@ -2266,7 +2267,16 @@ cc:SourceCode
 	dct:description rdf:type owl:AnnotationProperty .
 	dct:isVersionOf rdf:type owl:AnnotationProperty .
 	dct:format rdf:type owl:AnnotationProperty .
-	dct:isPartOf rdf:type rdf:Property .
+	dct:isPartOf rdf:type rdf:Property, owl:ObjectProperty .
 	skos:Collection a owl:Class .
 	skos:Concept a owl:Class .
 	skos:ConceptScheme a owl:Class .
+	schema:Action a owl:Class .
+	schema:Organization a owl:Class .
+	schema:Person a owl:Class .
+	foaf:Agent a owl:Class .
+	foaf:Organization a owl:Class .
+	foaf:Person a owl:Class .
+	vcard:Agent a owl:Class .
+	vcard:Individual a owl:Class .
+	vcard:Organization a owl:Class .

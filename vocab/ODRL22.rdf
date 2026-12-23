@@ -95,22 +95,31 @@
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/format"/>
-  <rdf:Property rdf:about="http://purl.org/dc/terms/isPartOf"/>
+  <rdf:Property rdf:about="http://purl.org/dc/terms/isPartOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Property>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/isVersionOf"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/subject"/>
+  <owl:Class rdf:about="http://schema.org/Action"/>
+  <owl:Class rdf:about="http://schema.org/Organization"/>
+  <owl:Class rdf:about="http://schema.org/Person"/>
   <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Collection"/>
   <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept"/>
   <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#broader"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#broaderTransitive"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#hasTopConcept"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#member"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#note"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#scopeNote"/>
+  <owl:Class rdf:about="http://www.w3.org/2006/vcard/ns#Agent"/>
+  <owl:Class rdf:about="http://www.w3.org/2006/vcard/ns#Individual"/>
+  <owl:Class rdf:about="http://www.w3.org/2006/vcard/ns#Organization"/>
   <owl:Ontology rdf:about="http://www.w3.org/ns/odrl/2/">
     <dct:contributor>W3C Permissions &amp; Obligations Expression Working Group</dct:contributor>
     <dct:creator>Michael Steidl</dct:creator>
@@ -1679,6 +1688,7 @@
     <skos:definition xml:lang="en">The act of making available the asset to a third-party for a fixed period of time with exchange of value.</skos:definition>
   </Action>
   <rdf:Property rdf:about="http://www.w3.org/ns/odrl/2/leftOperand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/odrl/2/Constraint"/>
     <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/odrl/2/"/>
@@ -1969,6 +1979,7 @@
     <skos:scopeNote xml:lang="en">Non-Normative</skos:scopeNote>
   </LeftOperand>
   <rdf:Property rdf:about="http://www.w3.org/ns/odrl/2/profile">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/odrl/2/Policy"/>
     <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/odrl/2/"/>
@@ -2249,6 +2260,7 @@
     <skos:exactMatch rdf:resource="http://creativecommons.org/ns#ShareAlike"/>
   </Action>
   <rdf:Property rdf:about="http://www.w3.org/ns/odrl/2/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:domain>
       <owl:Class>
@@ -2501,6 +2513,7 @@
     <includedIn rdf:resource="http://www.w3.org/ns/odrl/2/use"/>
   </Action>
   <rdf:Property rdf:about="http://www.w3.org/ns/odrl/2/unit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:domain rdf:resource="http://www.w3.org/ns/odrl/2/Constraint"/>
     <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/odrl/2/"/>
     <rdfs:label xml:lang="en">Unit</rdfs:label>
@@ -2573,4 +2586,7 @@
     <skos:definition xml:lang="en">The relation is satisfied when only one, and not more, of the Constraints is satisfied</skos:definition>
     <skos:note xml:lang="en">This property MUST only be used for Logical Constraints, and the list of operand values MUST be Constraint instances.</skos:note>
   </rdf:Property>
+  <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Agent"/>
+  <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Organization"/>
+  <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
 </rdf:RDF>
