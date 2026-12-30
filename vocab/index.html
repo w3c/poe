@@ -1524,7 +1524,7 @@ The Policy element MAY also contain constraint elements which are Constraints re
 <li>type - an IRI</li>
 <li>partOf - an IRI</li>
 <li>source - an IRI</li>
-<li>id - an local identifier for this element</li>
+<li>id - a local identifier for this element</li>
 <li>idref - a reference to an Asset element</li>
 </ul>
 <p>Asset element attributes MUST be used as defined by one of the sets of attributes and their cardinalities below:</p>
@@ -1577,7 +1577,7 @@ The Policy element MAY also contain constraint elements which are Constraints re
 <ul>
 <li>uid - an IRI</li>
 <li>id - a local identifier for this element</li>
-<li>idref - a reference to an Duty element</li>
+<li>idref - a reference to a Duty element</li>
 </ul>
 <p>Duty element attributes MUST be used as defined by one of the sets of attributes and their cardinalities below:</p>
 <ol>
@@ -1608,7 +1608,7 @@ The Policy element MAY also contain constraint elements which are Constraints re
 <li>unit - an IRI</li>
 <li>status - string</li>
 <li>id - a local identifier for this element</li>
-<li>idref - a reference to an Constraint element</li>
+<li>idref - a reference to a Constraint element</li>
 </ul>
 <P><strong>NOTE:</strong> The Constraint <strong>name</strong> attribute is called <strong>leftOperand</strong> in the ODRL Information Model.</P>
 <p>Constraint element attributes MUST be used as defined by one of the sets of attributes and their cardinalities below:</p>
@@ -1666,7 +1666,7 @@ The Policy element MAY also contain constraint elements which are Constraints re
   
 <p><strong>XML Linking</strong></p>
 
-<p>To support repeating the same element content across Permissions and Prohibitions, the Asset, Party, Constraint, Action, and Duty elements support the xml id and idref attributes. Any of these element that has been identified using the id attribute can then be referred to by an element with the same name using the idref attribute. In this case, the referring element must have no other content. </p>
+<p>To support repeating the same element content across Permissions and Prohibitions, the Asset, Party, Constraint, Action, and Duty elements support the xml id and idref attributes. Any of these elements that has been identified using the id attribute can then be referred to by an element with the same name using the idref attribute. In this case, the referring element must have no other content. </p>
     <p>As shown in the below example, the Prohibition refers to elements defined in the Permission, except for the Constraint element. In this case, the assignee can play the music asset in Italy but not in France.</p>
     
 <div id="link-xml">
@@ -1705,7 +1705,7 @@ The Policy element MAY also contain constraint elements which are Constraints re
 
 <p id="xml-logical"><strong>Logical Constraints</strong></p>
 
-<p>To support Logical Constraints, Constraint objects can be expressed at the Policy level and locally identified with the <code>id</code> attribute. The Logical Constraint (in the Rule) can then refer to these Constraints using its <code>#id</code> in the leftOperand, and the logical relationship in the name attribute.</p>
+<p>To support Logical Constraints, Constraint objects can be expressed at the Policy level and locally identified with the <code>id</code> attribute. The Logical Constraint (in the Rule) can then refer to these Constraints using its <code>#id</code> in the rightOperand, and the logical relationship in the name attribute.</p>
 	
  <p>ODRL XML processing systems MUST detect the use of <code>#id</code> in the rightOperand in Logical Constraints. If detected, the processing model for Logical Constraints (defined in [[!odrl-model]]) MUST then be followed.</p>
 	
@@ -1717,7 +1717,7 @@ The Policy element MAY also contain constraint elements which are Constraints re
           uid="http://example.com/policy:9001"
           profile="http://example.com/odrl:profile:10X">
     &lt;o:party uid="http://example.com/billie"
-             function="http://www.w3.org/ns/odrl/2/assignee"/>
+             function="http://www.w3.org/ns/odrl/2/assigner"/>
     &lt;o:permission>
         &lt;o:asset uid="http://example.com/music:4545" 
                  relation="http://www.w3.org/ns/odrl/2/target"/>
