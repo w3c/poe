@@ -98,9 +98,11 @@
   <rdf:Property rdf:about="http://purl.org/dc/terms/isPartOf">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
   </rdf:Property>
+  <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/isReplacedBy"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/isVersionOf"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/issued"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+  <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/replaces"/>
   <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/subject"/>
   <owl:Class rdf:about="http://schema.org/Action"/>
   <owl:Class rdf:about="http://schema.org/Organization"/>
@@ -111,7 +113,6 @@
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#broader"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#broaderTransitive"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition"/>
-  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#exactMatch"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#hasTopConcept"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#member"/>
   <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#note"/>
@@ -936,7 +937,7 @@
     <rdfs:label xml:lang="en">Append</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of adding to the end of an asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/appendTo">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -944,7 +945,7 @@
     <rdfs:label xml:lang="en">Append To</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of appending data to the Asset without modifying the Asset in any other way.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/archive">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -1029,7 +1030,7 @@
     <rdfs:label xml:lang="en">Attach policy</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of keeping the policy notice with the asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://creativecommons.org/ns#Notice"/>
+    <dct:isReplacedBy rdf:resource="http://creativecommons.org/ns#Notice"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/attachSource">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -1037,7 +1038,7 @@
     <rdfs:label xml:lang="en">Attach source</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of attaching the source of the asset and its derivatives.</skos:definition>
-    <skos:exactMatch rdf:resource="http://creativecommons.org/ns#SourceCode"/>
+    <dct:isReplacedBy rdf:resource="http://creativecommons.org/ns#SourceCode"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/attribute">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -1074,7 +1075,7 @@
     <rdfs:label xml:lang="en">Commercialize</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of using the asset in a business environment.</skos:definition>
-    <skos:exactMatch rdf:resource="http://creativecommons.org/ns#CommercialUse"/>
+    <dct:isReplacedBy rdf:resource="http://creativecommons.org/ns#CommercialUse"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/compensate">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -1216,7 +1217,7 @@
     <rdfs:label xml:lang="en">Copy</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of making an exact reproduction of the asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/reproduce"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/reproduce"/>
   </Action>
   <owl:Thing rdf:about="http://www.w3.org/ns/odrl/2/core">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -1293,7 +1294,7 @@
     <rdfs:label xml:lang="en">Device</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">An identified device used for exercising the action of the Rule.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/systemDevice"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/systemDevice"/>
     <skos:note xml:lang="en">See System Device.</skos:note>
   </LeftOperand>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/digitize">
@@ -1381,7 +1382,7 @@
     <rdfs:label xml:lang="en">Export</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of transforming the asset into a new form.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/transform"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/transform"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/extract">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -1709,7 +1710,7 @@
     <rdfs:label xml:lang="en">License</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of granting the right to use the asset to a third-party.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/grantUse"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/grantUse"/>
   </Action>
   <Operator rdf:about="http://www.w3.org/ns/odrl/2/lt">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1878,7 +1879,7 @@
     <rdfs:label xml:lang="en">Pay</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of paying a financial amount to a party for use of the asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/compensate"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/compensate"/>
   </Action>
   <LeftOperand rdf:about="http://www.w3.org/ns/odrl/2/payAmount">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -1896,7 +1897,7 @@
     <rdfs:label xml:lang="en">Payee Party</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The Party is the recipient of the payment.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/compensatedParty"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/compensatedParty"/>
     <skos:scopeNote xml:lang="en">Non-Normative</skos:scopeNote>
   </rdf:Property>
   <LeftOperand rdf:about="http://www.w3.org/ns/odrl/2/percentage">
@@ -2249,7 +2250,7 @@
     <rdfs:label xml:lang="en">Share</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of the non-commercial reproduction and distribution of the asset to third-parties.</skos:definition>
-    <skos:exactMatch rdf:resource="http://creativecommons.org/ns#Sharing"/>
+    <dct:isReplacedBy rdf:resource="http://creativecommons.org/ns#Sharing"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/shareAlike">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -2257,7 +2258,7 @@
     <rdfs:label xml:lang="en">Share-alike</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of distributing any derivative asset under the same terms as the original asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://creativecommons.org/ns#ShareAlike"/>
+    <dct:isReplacedBy rdf:resource="http://creativecommons.org/ns#ShareAlike"/>
   </Action>
   <rdf:Property rdf:about="http://www.w3.org/ns/odrl/2/source">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -2341,7 +2342,7 @@
     <rdfs:label xml:lang="en">System</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">An identified computing system used for exercising the action of the Rule.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/systemDevice"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/systemDevice"/>
     <skos:note xml:lang="en">See System Device</skos:note>
   </LeftOperand>
   <LeftOperand rdf:about="http://www.w3.org/ns/odrl/2/systemDevice">
@@ -2350,8 +2351,8 @@
     <rdfs:isDefinedBy rdf:resource="http://www.w3.org/ns/odrl/2/"/>
     <rdfs:label xml:lang="en">System Device</rdfs:label>
     <skos:definition xml:lang="en">An identified computing system or computing device used for exercising the action of the Rule.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/device"/>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/system"/>
+    <dct:replaces rdf:resource="http://www.w3.org/ns/odrl/2/device"/>
+    <dct:replaces rdf:resource="http://www.w3.org/ns/odrl/2/system"/>
     <skos:note xml:lang="en">Example: The system device can be identified by a unique code created from the used hardware.</skos:note>
     <skos:scopeNote xml:lang="en">Non-Normative</skos:scopeNote>
   </LeftOperand>
@@ -2567,7 +2568,7 @@
     <rdfs:label xml:lang="en">Write</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of writing to the Asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
   </Action>
   <Action rdf:about="http://www.w3.org/ns/odrl/2/writeTo">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -2575,7 +2576,7 @@
     <rdfs:label xml:lang="en">Write to</rdfs:label>
     <owl:deprecated rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:deprecated>
     <skos:definition xml:lang="en">The act of adding data to the Asset.</skos:definition>
-    <skos:exactMatch rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
+    <dct:isReplacedBy rdf:resource="http://www.w3.org/ns/odrl/2/modify"/>
   </Action>
   <rdf:Property rdf:about="http://www.w3.org/ns/odrl/2/xone">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>

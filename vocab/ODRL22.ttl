@@ -1077,7 +1077,7 @@ odrl:
 	skos:definition "An identified device used for exercising the action of the Rule."@en ;
 	skos:note "See System Device."@en ;
     owl:deprecated true ;
-	skos:exactMatch :systemDevice .
+	dct:isReplacedBy :systemDevice .
 
 :elapsedTime
 	a :LeftOperand, owl:NamedIndividual, skos:Concept ;
@@ -1241,12 +1241,12 @@ odrl:
 	skos:definition "An identified computing system used for exercising the action of the Rule."@en ;
     owl:deprecated true ;
 	skos:note "See System Device"@en ;
-	skos:exactMatch :systemDevice .
+	dct:isReplacedBy :systemDevice .
 
 :systemDevice
 	a :LeftOperand, owl:NamedIndividual, skos:Concept ;
 	rdfs:isDefinedBy odrl: ;
-	skos:exactMatch :system, :device ;
+	dct:replaces :system, :device ;
 	rdfs:label "System Device"@en ;
 	skos:definition "An identified computing system or computing device used for exercising the action of the Rule."@en ;
 	skos:note "Example: The system device can be identified by a unique code created from the used hardware."@en ;
@@ -1370,7 +1370,7 @@ odrl:
 	rdfs:label "Append"@en ;
 	skos:definition "The act of adding to the end of an asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch :modify .
+	dct:isReplacedBy :modify .
 
 :appendTo
 	a :Action, skos:Concept ;
@@ -1379,7 +1379,7 @@ odrl:
 #	skos:broaderTransitive odrl:writeTo ;
 	skos:definition "The act of appending data to the Asset without modifying the Asset in any other way."@en ;
     owl:deprecated true ;
-	skos:exactMatch :modify .
+	dct:isReplacedBy :modify .
 
 :archive
 	a :Action, skos:Concept ;
@@ -1413,7 +1413,7 @@ odrl:
 	rdfs:label "Copy"@en ;
 	skos:definition "The act of making an exact reproduction of the asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch :reproduce .
+	dct:isReplacedBy :reproduce .
 
 :delete
 	a :Action, skos:Concept ;
@@ -1483,7 +1483,7 @@ odrl:
 	rdfs:label "Export"@en ;
 	skos:definition "The act of transforming the asset into a new form."@en ;
     owl:deprecated true ;
-	skos:exactMatch :transform .
+	dct:isReplacedBy :transform .
 
 
 :extract
@@ -1552,7 +1552,7 @@ odrl:
 	rdfs:label "License"@en ;
 	skos:definition "The act of granting the right to use the asset to a third-party."@en ;
     owl:deprecated true ;
-	skos:exactMatch :grantUse .
+	dct:isReplacedBy :grantUse .
 
 
 :lend
@@ -1605,7 +1605,7 @@ odrl:
 	rdfs:label "Pay"@en ;
 	skos:definition "The act of paying a financial amount to a party for use of the asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch :compensate .
+	dct:isReplacedBy :compensate .
 
 :play
 	a :Action, skos:Concept ;
@@ -1757,7 +1757,7 @@ odrl:
 	rdfs:label "Write"@en ;
 	skos:definition "The act of writing to the Asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch :modify .
+	dct:isReplacedBy :modify .
 
 
 :writeTo
@@ -1766,7 +1766,7 @@ odrl:
 	rdfs:label "Write to"@en ;
 	skos:definition "The act of adding data to the Asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch :modify .
+	dct:isReplacedBy :modify .
 
 
 ## Functions
@@ -1873,7 +1873,7 @@ odrl:
 	rdfs:label "Payee Party"@en ;
 	skos:definition "The Party is the recipient of the payment."@en ;
     owl:deprecated true ;
-	skos:exactMatch :compensatedParty ;
+	dct:isReplacedBy :compensatedParty ;
     skos:scopeNote "Non-Normative"@en .
 
 
@@ -2111,7 +2111,7 @@ odrl:
 	rdfs:label "Attach policy"@en ;
 	skos:definition "The act of keeping the policy notice with the asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch cc:Notice .
+	dct:isReplacedBy cc:Notice .
 
 :attachSource
 	a :Action, skos:Concept ;
@@ -2119,7 +2119,7 @@ odrl:
 	rdfs:label "Attach source"@en ;
 	skos:definition "The act of attaching the source of the asset and its derivatives."@en ;
     owl:deprecated true ;
-	skos:exactMatch cc:SourceCode .
+	dct:isReplacedBy cc:SourceCode .
 
 :shareAlike
 	a :Action, skos:Concept ;
@@ -2127,7 +2127,7 @@ odrl:
 	rdfs:label "Share-alike"@en ;
 	skos:definition "The act of distributing any derivative asset under the same terms as the original asset."@en ;
     owl:deprecated true ;
-	skos:exactMatch cc:ShareAlike .
+	dct:isReplacedBy cc:ShareAlike .
 
 :commercialize
 	a :Action, skos:Concept ;
@@ -2135,7 +2135,7 @@ odrl:
 	rdfs:label "Commercialize"@en ;
 	skos:definition "The act of using the asset in a business environment."@en ;
     owl:deprecated true ;
-	skos:exactMatch cc:CommercialUse .
+	dct:isReplacedBy cc:CommercialUse .
 
 :share
 	a :Action, skos:Concept ;
@@ -2143,7 +2143,7 @@ odrl:
 	rdfs:label "Share"@en ;
 	skos:definition "The act of the non-commercial reproduction and distribution of the asset to third-parties."@en ;
     owl:deprecated true ;
-	skos:exactMatch cc:Sharing .
+	dct:isReplacedBy cc:Sharing .
 
 
 :proximity
@@ -2258,7 +2258,6 @@ cc:SourceCode
 	skos:definition rdf:type owl:AnnotationProperty .
 	skos:broaderTransitive rdf:type owl:AnnotationProperty .
 	skos:hasTopConcept rdf:type owl:AnnotationProperty .
-	skos:exactMatch rdf:type owl:AnnotationProperty .
 	dct:contributor rdf:type owl:AnnotationProperty .
 	dct:license rdf:type owl:AnnotationProperty .
 	dct:issued rdf:type owl:AnnotationProperty .
@@ -2267,6 +2266,8 @@ cc:SourceCode
 	dct:description rdf:type owl:AnnotationProperty .
 	dct:isVersionOf rdf:type owl:AnnotationProperty .
 	dct:format rdf:type owl:AnnotationProperty .
+	dct:isReplacedBy rdf:type owl:AnnotationProperty .
+	dct:replaces rdf:type owl:AnnotationProperty .
 	dct:isPartOf rdf:type rdf:Property, owl:ObjectProperty .
 	skos:Collection a owl:Class .
 	skos:Concept a owl:Class .
