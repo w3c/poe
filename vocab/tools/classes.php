@@ -27,7 +27,7 @@
 					$this->addPropertyList($list, $union, $skip);
 					continue;
 				}
-                if ($value instanceof Phpspecgen_Term)
+                if ($value instanceof Phpspecgen_Term && $value->get('rdfs:isDefinedBy') !== null)
 				{
 					$list[$k] = $value->termLink();
                 }
